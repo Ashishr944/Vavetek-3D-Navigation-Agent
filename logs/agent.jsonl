@@ -1,0 +1,283 @@
+{"event":"tool_call","scene":"A","attempt":1,"tool":"generate_routes","arguments":{"strategy":"positive_y","seed":1}}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,2],[6.51,7.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,3.7],[6.51,7.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,5.2],[6.51,7.5,5.2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"decision_summary","scene":"A","status":"ok","attempts":1,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"generate_routes","arguments":{"strategy":"positive_y","seed":1}}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,2],[6.51,7.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,3.7],[6.51,7.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,4.0],[6.51,7.5,4.0],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":"candidate is not distinct from accepted routes","strategy":"positive_y"}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":"need more distinct valid routes","strategy":"positive_y"}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"generate_routes","arguments":{"strategy":"negative_y","seed":2}}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,2.5,2],[6.51,2.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,2.5,3.7],[6.51,2.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,2.5,4.0],[6.51,2.5,4.0],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"retry","scene":"B","attempt":2,"next_attempt":3,"reason":"candidate is not distinct from accepted routes","strategy":"negative_y"}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":4,"waypoints":[[1,5,2],[3.49,5,2],[3.49,0.5,2],[6.51,0.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":2,"next_attempt":3,"reason":["obstacle_clearance"],"strategy":"negative_y"}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":5,"waypoints":[[1,5,2],[3.49,5,2],[3.49,0.5,3.7],[6.51,0.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":2,"next_attempt":3,"reason":["obstacle_clearance"],"strategy":"negative_y"}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":6,"waypoints":[[1,5,2],[3.49,5,2],[3.49,0.5,4.0],[6.51,0.5,4.0],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":2,"next_attempt":3,"reason":["obstacle_clearance"],"strategy":"negative_y"}
+{"event":"decision_summary","scene":"B","status":"ok","attempts":2,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"generate_routes","arguments":{"strategy":"randomized","seed":1}}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3,4.972936914353174,3.137421125396563],[7,4.972936914353174,3.137421125396563],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3,6.122241993161101,0.20904263543073753],[7,6.122241993161101,0.20904263543073753],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3,5.373632063312024,1.7329002136770693],[7,5.373632063312024,1.7329002136770693],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":4,"waypoints":[[1,5,2],[3,5.886893629470814,2.683974027487397],[7,5.886893629470814,2.683974027487397],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":5,"waypoints":[[1,5,2],[3,2.848351202740594,3.8124160451768394],[7,2.848351202740594,3.8124160451768394],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":6,"waypoints":[[1,5,2],[3,3.265684195122586,1.7408494736320739],[7,3.265684195122586,1.7408494736320739],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":7,"waypoints":[[1,5,2],[3,6.000278600404484,2.1970507082346376],[7,6.000278600404484,2.1970507082346376],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":8,"waypoints":[[1,5,2],[3,3.800788467182957,0.7193762571179003],[7,3.800788467182957,0.7193762571179003],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":9,"waypoints":[[1,5,2],[3,8.923776397995193,2.386222363312516],[7,8.923776397995193,2.386222363312516],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":10,"waypoints":[[1,5,2],[3,9.622480169052682,1.5254644393582697],[7,9.622480169052682,1.5254644393582697],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":"candidate is not distinct from accepted routes","strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":11,"waypoints":[[1,5,2],[3,0.2657484874943661,1.6281710070581012],[7,0.2657484874943661,1.6281710070581012],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":12,"waypoints":[[1,5,2],[3,5.1391553106344805,1.7686895802168068],[7,5.1391553106344805,1.7686895802168068],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":13,"waypoints":[[1,5,2],[3,7.900682738073224,1.1127303929610721],[7,7.900682738073224,1.1127303929610721],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":14,"waypoints":[[1,5,2],[3,8.607084317802386,1.3786525372833438],[7,8.607084317802386,1.3786525372833438],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":"candidate is not distinct from accepted routes","strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":15,"waypoints":[[1,5,2],[3,4.622321386329755,0.5430797553932489],[7,4.622321386329755,0.5430797553932489],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":16,"waypoints":[[1,5,2],[3,0.17893463791955777,3.693076724201241],[7,0.17893463791955777,3.693076724201241],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":17,"waypoints":[[1,5,2],[3,2.4395687665878816,2.865770753476283],[7,2.4395687665878816,2.865770753476283],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":18,"waypoints":[[1,5,2],[3,2.5044673689327834,1.0858815535795792],[7,2.5044673689327834,1.0858815535795792],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":19,"waypoints":[[1,5,2],[3,0.2566692763369538,2.625000713652572],[7,0.2566692763369538,2.625000713652572],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":20,"waypoints":[[1,5,2],[3,9.261992268991266,1.741360159745756],[7,9.261992268991266,1.741360159745756],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":"candidate is not distinct from accepted routes","strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":21,"waypoints":[[1,5,2],[3,2.63920870132908,0.4378153185981275],[7,2.63920870132908,0.4378153185981275],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":22,"waypoints":[[1,5,2],[3,6.469524508674819,1.1257451039216382],[7,6.469524508674819,1.1257451039216382],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":23,"waypoints":[[1,5,2],[3,4.523153277587876,3.644521786624918],[7,4.523153277587876,3.644521786624918],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":24,"waypoints":[[1,5,2],[3,1.4540243607298775,0.04228413197752667],[7,1.4540243607298775,0.04228413197752667],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":"randomized"}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":"need more distinct valid routes","strategy":"randomized"}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"generate_routes","arguments":{"strategy":"positive_y","seed":2}}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,2],[6.51,7.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,3.7],[6.51,7.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,4.0],[6.51,7.5,4.0],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"retry","scene":"B","attempt":2,"next_attempt":3,"reason":"candidate is not distinct from accepted routes","strategy":"positive_y"}
+{"event":"decision_summary","scene":"B","status":"ok","attempts":2,"routes":3,"recommended":"R1","reason":"R1 is the clearance of 3 distinct validated route(s): 12.842 m with 1.765 m minimum clearance."}
+{"event":"decision_summary","scene":"C","status":"infeasible","reason":"Obstacle wall expanded by the required 0.5 m clearance spans the complete usable Y/Z cross-section between start and goal."}
+{"event":"tool_call","scene":"Z","attempt":1,"tool":"generate_routes","arguments":{"strategy":"positive_y","seed":1}}
+{"event":"tool_call","scene":"Z","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,2],[6.51,7.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"Z","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"Z","attempt":1,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,3.7],[6.51,7.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"Z","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"Z","attempt":1,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,5.2],[6.51,7.5,5.2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"Z","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"decision_summary","scene":"Z","status":"ok","attempts":1,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}
+{"event":"decision_summary","scene":"C","status":"infeasible","reason":"Obstacle wall expanded by the required 0.5 m clearance spans the complete usable Y/Z cross-section between start and goal."}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"waypoints":[[1,5,2],[9,5,2]]}}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"A","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":null}
+{"event":"retry","scene":"A","attempt":1,"next_attempt":2,"reason":"need more distinct valid routes","strategy":null}
+{"event":"tool_call","scene":"A","attempt":2,"tool":"generate_routes","arguments":{"strategy":"negative_y","seed":2}}
+{"event":"tool_call","scene":"A","attempt":2,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,2.5,2],[6.51,2.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":2,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,2.5,3.7],[6.51,2.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":2,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,2.5,5.2],[6.51,2.5,5.2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"decision_summary","scene":"A","status":"ok","attempts":2,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"interpret_request","arguments":{}}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"generate_routes","arguments":{"strategy":"positive_y","seed":1}}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,2],[6.51,7.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,3.7],[6.51,7.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,5.2],[6.51,7.5,5.2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"decision_summary","scene":"A","status":"ok","attempts":1,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"interpret_request","arguments":{}}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"generate_routes","arguments":{"strategy":"positive_y","seed":1}}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,2],[6.51,7.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,3.7],[6.51,7.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,5.2],[6.51,7.5,5.2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"decision_summary","scene":"A","status":"ok","attempts":1,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"generate_routes","arguments":{"strategy":"positive_y","seed":1}}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,2],[6.51,7.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,3.7],[6.51,7.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,5.2],[6.51,7.5,5.2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"decision_summary","scene":"A","status":"ok","attempts":1,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"generate_routes","arguments":{"strategy":"positive_y","seed":1}}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,2],[6.51,7.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,3.7],[6.51,7.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,4.0],[6.51,7.5,4.0],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":"candidate is not distinct from accepted routes","strategy":"positive_y"}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":"need more distinct valid routes","strategy":"positive_y"}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"generate_routes","arguments":{"strategy":"negative_y","seed":2}}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,2.5,2],[6.51,2.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,2.5,3.7],[6.51,2.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,2.5,4.0],[6.51,2.5,4.0],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"retry","scene":"B","attempt":2,"next_attempt":3,"reason":"candidate is not distinct from accepted routes","strategy":"negative_y"}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":4,"waypoints":[[1,5,2],[3.49,5,2],[3.49,0.5,2],[6.51,0.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":2,"next_attempt":3,"reason":["obstacle_clearance"],"strategy":"negative_y"}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":5,"waypoints":[[1,5,2],[3.49,5,2],[3.49,0.5,3.7],[6.51,0.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":2,"next_attempt":3,"reason":["obstacle_clearance"],"strategy":"negative_y"}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":6,"waypoints":[[1,5,2],[3.49,5,2],[3.49,0.5,4.0],[6.51,0.5,4.0],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":2,"next_attempt":3,"reason":["obstacle_clearance"],"strategy":"negative_y"}
+{"event":"decision_summary","scene":"B","status":"ok","attempts":2,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"generate_routes","arguments":{"strategy":"positive_y","seed":1}}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,2],[6.51,7.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,3.7],[6.51,7.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,5.2],[6.51,7.5,5.2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"decision_summary","scene":"A","status":"ok","attempts":1,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}
+{"event":"tool_call","scene":"Z","attempt":1,"tool":"generate_routes","arguments":{"strategy":"positive_y","seed":1}}
+{"event":"tool_call","scene":"Z","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,2],[6.51,7.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"Z","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"Z","attempt":1,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,3.7],[6.51,7.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"Z","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"Z","attempt":1,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,5.2],[6.51,7.5,5.2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"Z","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"decision_summary","scene":"Z","status":"ok","attempts":1,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}
+{"event":"decision_summary","scene":"C","status":"infeasible","reason":"Obstacle wall expanded by the required 0.5 m clearance spans the complete usable Y/Z cross-section between start and goal."}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"waypoints":[[1,5,2],[9,5,2]]}}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"A","attempt":1,"next_attempt":2,"reason":["obstacle_clearance"],"strategy":null}
+{"event":"retry","scene":"A","attempt":1,"next_attempt":2,"reason":"need more distinct valid routes","strategy":null}
+{"event":"tool_call","scene":"A","attempt":2,"tool":"generate_routes","arguments":{"strategy":"negative_y","seed":2}}
+{"event":"tool_call","scene":"A","attempt":2,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,2.5,2],[6.51,2.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":2,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,2.5,3.7],[6.51,2.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":2,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,2.5,5.2],[6.51,2.5,5.2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"decision_summary","scene":"A","status":"ok","attempts":2,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"interpret_request","arguments":{}}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"generate_routes","arguments":{"strategy":"positive_y","seed":1}}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,2],[6.51,7.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,3.7],[6.51,7.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,5.2],[6.51,7.5,5.2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"decision_summary","scene":"A","status":"ok","attempts":1,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"interpret_request","arguments":{}}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"generate_routes","arguments":{"strategy":"positive_y","seed":1}}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,2],[6.51,7.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,3.7],[6.51,7.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,5.2],[6.51,7.5,5.2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"decision_summary","scene":"A","status":"ok","attempts":1,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"generate_routes","arguments":{"strategy":"positive_y","seed":1}}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,2],[6.51,7.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,3.7],[6.51,7.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,5.2],[6.51,7.5,5.2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"decision_summary","scene":"A","status":"ok","attempts":1,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"generate_routes","arguments":{"strategy":"positive_y","seed":1}}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,2],[6.51,7.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,3.7],[6.51,7.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":1,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,4.0],[6.51,7.5,4.0],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":"candidate is not distinct from accepted routes","strategy":"positive_y"}
+{"event":"retry","scene":"B","attempt":1,"next_attempt":2,"reason":"need more distinct valid routes","strategy":"positive_y"}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"generate_routes","arguments":{"strategy":"negative_y","seed":2}}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,2.5,2],[6.51,2.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,2.5,3.7],[6.51,2.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,2.5,4.0],[6.51,2.5,4.0],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":true,"failed_checks":[]}
+{"event":"retry","scene":"B","attempt":2,"next_attempt":3,"reason":"candidate is not distinct from accepted routes","strategy":"negative_y"}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":4,"waypoints":[[1,5,2],[3.49,5,2],[3.49,0.5,2],[6.51,0.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":2,"next_attempt":3,"reason":["obstacle_clearance"],"strategy":"negative_y"}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":5,"waypoints":[[1,5,2],[3.49,5,2],[3.49,0.5,3.7],[6.51,0.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":2,"next_attempt":3,"reason":["obstacle_clearance"],"strategy":"negative_y"}
+{"event":"tool_call","scene":"B","attempt":2,"tool":"validate_route","arguments":{"candidate_index":6,"waypoints":[[1,5,2],[3.49,5,2],[3.49,0.5,4.0],[6.51,0.5,4.0],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"B","attempt":2,"valid":false,"failed_checks":["obstacle_clearance"]}
+{"event":"retry","scene":"B","attempt":2,"next_attempt":3,"reason":["obstacle_clearance"],"strategy":"negative_y"}
+{"event":"decision_summary","scene":"B","status":"ok","attempts":2,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"generate_routes","arguments":{"strategy":"positive_y","seed":1}}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":1,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,2],[6.51,7.5,2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":2,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,3.7],[6.51,7.5,3.7],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"tool_call","scene":"A","attempt":1,"tool":"validate_route","arguments":{"candidate_index":3,"waypoints":[[1,5,2],[3.49,5,2],[3.49,7.5,5.2],[6.51,7.5,5.2],[6.51,5,2],[9,5,2]]}}
+{"event":"validation","scene":"A","attempt":1,"valid":true,"failed_checks":[]}
+{"event":"decision_summary","scene":"A","status":"ok","attempts":1,"routes":3,"recommended":"R1","reason":"R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance."}

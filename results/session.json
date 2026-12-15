@@ -1,0 +1,1657 @@
+{
+  "scene_id": "B",
+  "constraints": {
+    "start": [
+      1,
+      5,
+      2
+    ],
+    "goal": [
+      9,
+      5,
+      2
+    ],
+    "max_altitude": 4.0,
+    "max_distance": 30,
+    "clearance": 0.5,
+    "obstacle_ids": [
+      "O1",
+      "O2"
+    ],
+    "obstacles": [
+      {
+        "id": "O1",
+        "min": [
+          4,
+          3,
+          0
+        ],
+        "max": [
+          6,
+          7,
+          5
+        ]
+      },
+      {
+        "id": "O2",
+        "min": [
+          4,
+          0,
+          0
+        ],
+        "max": [
+          6,
+          2,
+          9
+        ]
+      }
+    ],
+    "preference": "clearance",
+    "scene_id": "B"
+  },
+  "attempt_history": [
+    {
+      "request": "Find three routes and recommend the shortest.",
+      "attempt": 1,
+      "tool": "generate_routes",
+      "arguments": {
+        "strategy": "positive_y",
+        "seed": 1
+      },
+      "candidate_count": 3,
+      "accepted_count": 3,
+      "failures": []
+    },
+    {
+      "request": "Use case B obstacles and limit altitude to 4 m.",
+      "attempt": 1,
+      "tool": "generate_routes",
+      "arguments": {
+        "strategy": "positive_y",
+        "seed": 1
+      },
+      "candidate_count": 3,
+      "accepted_count": 2,
+      "failures": [
+        [
+          "not_distinct"
+        ]
+      ]
+    },
+    {
+      "request": "Use case B obstacles and limit altitude to 4 m.",
+      "attempt": 2,
+      "tool": "generate_routes",
+      "arguments": {
+        "strategy": "negative_y",
+        "seed": 2
+      },
+      "candidate_count": 6,
+      "accepted_count": 4,
+      "failures": [
+        [
+          "not_distinct"
+        ],
+        [
+          "not_distinct"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "obstacle_clearance"
+        ]
+      ]
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "tool": "generate_routes",
+      "arguments": {
+        "strategy": "randomized",
+        "seed": 1
+      },
+      "candidate_count": 24,
+      "accepted_count": 2,
+      "failures": [
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "not_distinct"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "obstacle_clearance"
+        ]
+      ]
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 2,
+      "tool": "generate_routes",
+      "arguments": {
+        "strategy": "positive_y",
+        "seed": 2
+      },
+      "candidate_count": 3,
+      "accepted_count": 4,
+      "failures": [
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "not_distinct"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "obstacle_clearance"
+        ],
+        [
+          "not_distinct"
+        ]
+      ]
+    }
+  ],
+  "route_history": [
+    {
+      "request": "Find three routes and recommend the shortest.",
+      "attempt": 1,
+      "strategy": "positive_y",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          7.5,
+          2
+        ],
+        [
+          6.51,
+          7.5,
+          2
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 13.0,
+        "clearance": 0.5
+      },
+      "distinct": true
+    },
+    {
+      "request": "Find three routes and recommend the shortest.",
+      "attempt": 1,
+      "strategy": "positive_y",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          7.5,
+          3.7
+        ],
+        [
+          6.51,
+          7.5,
+          3.7
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 14.04648658313239,
+        "clearance": 0.5
+      },
+      "distinct": true
+    },
+    {
+      "request": "Find three routes and recommend the shortest.",
+      "attempt": 1,
+      "strategy": "positive_y",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          7.5,
+          5.2
+        ],
+        [
+          6.51,
+          7.5,
+          5.2
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 16.12157620169878,
+        "clearance": 0.5099999999999998
+      },
+      "distinct": true
+    },
+    {
+      "request": "Use case B obstacles and limit altitude to 4 m.",
+      "attempt": 1,
+      "strategy": "positive_y",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          7.5,
+          2
+        ],
+        [
+          6.51,
+          7.5,
+          2
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 13.0,
+        "clearance": 0.5
+      },
+      "distinct": true
+    },
+    {
+      "request": "Use case B obstacles and limit altitude to 4 m.",
+      "attempt": 1,
+      "strategy": "positive_y",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          7.5,
+          3.7
+        ],
+        [
+          6.51,
+          7.5,
+          3.7
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 14.04648658313239,
+        "clearance": 0.5
+      },
+      "distinct": true
+    },
+    {
+      "request": "Use case B obstacles and limit altitude to 4 m.",
+      "attempt": 1,
+      "strategy": "positive_y",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          7.5,
+          4.0
+        ],
+        [
+          6.51,
+          7.5,
+          4.0
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 14.403124237432849,
+        "clearance": 0.5
+      },
+      "distinct": false
+    },
+    {
+      "request": "Use case B obstacles and limit altitude to 4 m.",
+      "attempt": 2,
+      "strategy": "negative_y",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          2.5,
+          2
+        ],
+        [
+          6.51,
+          2.5,
+          2
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 13.0,
+        "clearance": 0.5
+      },
+      "distinct": true
+    },
+    {
+      "request": "Use case B obstacles and limit altitude to 4 m.",
+      "attempt": 2,
+      "strategy": "negative_y",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          2.5,
+          3.7
+        ],
+        [
+          6.51,
+          2.5,
+          3.7
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 14.04648658313239,
+        "clearance": 0.5
+      },
+      "distinct": true
+    },
+    {
+      "request": "Use case B obstacles and limit altitude to 4 m.",
+      "attempt": 2,
+      "strategy": "negative_y",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          2.5,
+          4.0
+        ],
+        [
+          6.51,
+          2.5,
+          4.0
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 14.403124237432849,
+        "clearance": 0.5
+      },
+      "distinct": false
+    },
+    {
+      "request": "Use case B obstacles and limit altitude to 4 m.",
+      "attempt": 2,
+      "strategy": "negative_y",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          0.5,
+          2
+        ],
+        [
+          6.51,
+          0.5,
+          2
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 17.0,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Use case B obstacles and limit altitude to 4 m.",
+      "attempt": 2,
+      "strategy": "negative_y",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          0.5,
+          3.7
+        ],
+        [
+          6.51,
+          0.5,
+          3.7
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 17.620810776644554,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Use case B obstacles and limit altitude to 4 m.",
+      "attempt": 2,
+      "strategy": "negative_y",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          0.5,
+          4.0
+        ],
+        [
+          6.51,
+          0.5,
+          4.0
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 17.848857801796104,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          4.972936914353174,
+          3.137421125396563
+        ],
+        [
+          7,
+          4.972936914353174,
+          3.137421125396563
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 8.60193838598611,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          6.122241993161101,
+          0.20904263543073753
+        ],
+        [
+          7,
+          6.122241993161101,
+          0.20904263543073753
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 9.819606644067647,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          5.373632063312024,
+          1.7329002136770693
+        ],
+        [
+          7,
+          5.373632063312024,
+          1.7329002136770693
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 8.104116574654553,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          5.886893629470814,
+          2.683974027487397
+        ],
+        [
+          7,
+          5.886893629470814,
+          2.683974027487397
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 8.584495950602747,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          2.848351202740594,
+          3.8124160451768394
+        ],
+        [
+          7,
+          2.848351202740594,
+          3.8124160451768394
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 10.903461296353388,
+        "clearance": 0.15164879725940583
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          3.265684195122586,
+          1.7408494736320739
+        ],
+        [
+          7,
+          3.265684195122586,
+          1.7408494736320739
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 9.319778306044103,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          6.000278600404484,
+          2.1970507082346376
+        ],
+        [
+          7,
+          6.000278600404484,
+          2.1970507082346376
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 8.489715474300315,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          3.800788467182957,
+          0.7193762571179003
+        ],
+        [
+          7,
+          3.800788467182957,
+          0.7193762571179003
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 9.320941823126713,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          8.923776397995193,
+          2.386222363312516
+        ],
+        [
+          7,
+          8.923776397995193,
+          2.386222363312516
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 12.841988223332313,
+        "clearance": 1.7645703632648535
+      },
+      "distinct": true
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          9.622480169052682,
+          1.5254644393582697
+        ],
+        [
+          7,
+          9.622480169052682,
+          1.5254644393582697
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 14.11780745252624,
+        "clearance": 1.9591477871573073
+      },
+      "distinct": false
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          0.2657484874943661,
+          1.6281710070581012
+        ],
+        [
+          7,
+          0.2657484874943661,
+          1.6281710070581012
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 14.305608993873982,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          5.1391553106344805,
+          1.7686895802168068
+        ],
+        [
+          7,
+          5.1391553106344805,
+          1.7686895802168068
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 8.036269917028868,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          7.900682738073224,
+          1.1127303929610721
+        ],
+        [
+          7,
+          7.900682738073224,
+          1.1127303929610721
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 11.266693251412498,
+        "clearance": 0.9006827380732236
+      },
+      "distinct": true
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          8.607084317802386,
+          1.3786525372833438
+        ],
+        [
+          7,
+          8.607084317802386,
+          1.3786525372833438
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 12.341973374486477,
+        "clearance": 1.6070843178023857
+      },
+      "distinct": false
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          4.622321386329755,
+          0.5430797553932489
+        ],
+        [
+          7,
+          4.622321386329755,
+          0.5430797553932489
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 9.006099373511827,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          0.17893463791955777,
+          3.693076724201241
+        ],
+        [
+          7,
+          0.17893463791955777,
+          3.693076724201241
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 14.974366500073492,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          2.4395687665878816,
+          2.865770753476283
+        ],
+        [
+          7,
+          2.4395687665878816,
+          2.865770753476283
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 10.724690951592406,
+        "clearance": 0.4395687665878816
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          2.5044673689327834,
+          1.0858815535795792
+        ],
+        [
+          7,
+          2.5044673689327834,
+          1.0858815535795792
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 10.652306561428855,
+        "clearance": 0.49553263106721657
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          0.2566692763369538,
+          2.625000713652572
+        ],
+        [
+          7,
+          0.2566692763369538,
+          2.625000713652572
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 14.371077522825104,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          9.261992268991266,
+          1.741360159745756
+        ],
+        [
+          7,
+          9.261992268991266,
+          1.741360159745756
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 13.43005252751183,
+        "clearance": 1.8662091652839727
+      },
+      "distinct": false
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          2.63920870132908,
+          0.4378153185981275
+        ],
+        [
+          7,
+          2.63920870132908,
+          0.4378153185981275
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 10.932173262314496,
+        "clearance": 0.36079129867091986
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          6.469524508674819,
+          1.1257451039216382
+        ],
+        [
+          7,
+          6.469524508674819,
+          1.1257451039216382
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 9.26263200496214,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          4.523153277587876,
+          3.644521786624918
+        ],
+        [
+          7,
+          4.523153277587876,
+          3.644521786624918
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 9.265675532487432,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 1,
+      "strategy": "randomized",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          1.4540243607298775,
+          0.04228413197752667
+        ],
+        [
+          7,
+          1.4540243607298775,
+          0.04228413197752667
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [
+          "obstacle_clearance"
+        ],
+        "length": 13.034731795510952,
+        "clearance": 0.0
+      }
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 2,
+      "strategy": "positive_y",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          7.5,
+          2
+        ],
+        [
+          6.51,
+          7.5,
+          2
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 13.0,
+        "clearance": 0.5
+      },
+      "distinct": true
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 2,
+      "strategy": "positive_y",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          7.5,
+          3.7
+        ],
+        [
+          6.51,
+          7.5,
+          3.7
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 14.04648658313239,
+        "clearance": 0.5
+      },
+      "distinct": true
+    },
+    {
+      "request": "Now find the route with the greatest clearance among the feasible routes.",
+      "attempt": 2,
+      "strategy": "positive_y",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          7.5,
+          4.0
+        ],
+        [
+          6.51,
+          7.5,
+          4.0
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "validation": {
+        "failed_checks": [],
+        "length": 14.403124237432849,
+        "clearance": 0.5
+      },
+      "distinct": false
+    }
+  ]
+}

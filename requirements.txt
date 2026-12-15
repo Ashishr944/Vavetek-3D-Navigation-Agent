@@ -1,0 +1,3 @@
+# Python 3.10+ standard library is used for the agent and CLI.
+# This dependency validates each output against schema/result.schema.json.
+jsonschema>=4.18,<5

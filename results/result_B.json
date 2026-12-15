@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.0",
+  "scene_id": "B",
+  "request": "Use case B obstacles and limit altitude to 4 m.",
+  "preference": "shortest",
+  "constraints_applied": {
+    "start": [
+      1,
+      5,
+      2
+    ],
+    "goal": [
+      9,
+      5,
+      2
+    ],
+    "max_altitude": 4.0,
+    "max_distance": 30,
+    "clearance": 0.5,
+    "obstacle_ids": [
+      "O1",
+      "O2"
+    ]
+  },
+  "routes": [
+    {
+      "id": "R1",
+      "rank": 1,
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          2.5,
+          2
+        ],
+        [
+          6.51,
+          2.5,
+          2
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "length_m": 13.0,
+      "min_clearance_m": 0.5,
+      "validation": {
+        "status": "valid",
+        "checks": {
+          "obstacle_clearance": true,
+          "bounds": true,
+          "altitude": true,
+          "distance": true
+        }
+      }
+    },
+    {
+      "id": "R2",
+      "rank": 2,
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          7.5,
+          2
+        ],
+        [
+          6.51,
+          7.5,
+          2
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "length_m": 13.0,
+      "min_clearance_m": 0.5,
+      "validation": {
+        "status": "valid",
+        "checks": {
+          "obstacle_clearance": true,
+          "bounds": true,
+          "altitude": true,
+          "distance": true
+        }
+      }
+    },
+    {
+      "id": "R3",
+      "rank": 3,
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          2.5,
+          3.7
+        ],
+        [
+          6.51,
+          2.5,
+          3.7
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "length_m": 14.046,
+      "min_clearance_m": 0.5,
+      "validation": {
+        "status": "valid",
+        "checks": {
+          "obstacle_clearance": true,
+          "bounds": true,
+          "altitude": true,
+          "distance": true
+        }
+      }
+    }
+  ],
+  "recommended_route_id": "R1",
+  "attempts": 2,
+  "max_attempts": 12,
+  "status": "ok",
+  "explanation": "R1 is the shortest of 3 distinct validated route(s): 13.000 m with 0.500 m minimum clearance.",
+  "rejected_routes": [
+    {
+      "id": "X1",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          0.5,
+          2
+        ],
+        [
+          6.51,
+          0.5,
+          2
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X2",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          0.5,
+          3.7
+        ],
+        [
+          6.51,
+          0.5,
+          3.7
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    },
+    {
+      "id": "X3",
+      "waypoints": [
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          3.49,
+          5,
+          2
+        ],
+        [
+          3.49,
+          0.5,
+          4.0
+        ],
+        [
+          6.51,
+          0.5,
+          4.0
+        ],
+        [
+          6.51,
+          5,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "failed_checks": [
+        "obstacle_clearance"
+      ]
+    }
+  ]
+}
